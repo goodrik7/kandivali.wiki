@@ -10,7 +10,7 @@
 <body>
 
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m5!3m4!1s0x3be7b7603597b8a5:0xd9137e955222647d!8m2!3d19.2132162!4d72.8491961">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 CA Kandivali West</a></p>
 <p>CA Kandivali</p>
 <p>
@@ -101,38 +101,33 @@ can also claim excess TDS paid at the time of return filing and claim a refund.
 </p>
 <p>
 
-
 <p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>M N and 
 Associates Chartered Accountant CA</strong></p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">Chartered Accountant</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">F-286, Raghuleela 
-Mall, Kandivali West,</p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">Behind Poisar Depot,</p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">Mumbai, Maharashtra 
-400067</p>
+<p style="margin:0in;font-family:Calibri;font-size:11.0pt">100 Divya Gunjan, Bandar Pakhadi Road, Kandivali West, Mumbai, Maharashtra 400067</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">
 <a href="http://www.mnpartners.in">www.mnpartners.in</a></p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p class="auto-style4">+91 9082514106</p>
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m7!3m6!1s0x0:0xd9137e955222647d!8m2!3d19.2131808!4d72.8492765!9m1!1b1">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 Client Reviews</a></p>
 <p>
 
 <p>&nbsp;</p>
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m5!3m4!1s0x3be7b7603597b8a5:0xd9137e955222647d!8m2!3d19.2132162!4d72.8491961">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 Tax Advisor Kandivali</a></p>
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m5!3m4!1s0x3be7b7603597b8a5:0xd9137e955222647d!8m2!3d19.2132162!4d72.8491961">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 Accounting Firm Kandivali</a></p>
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m5!3m4!1s0x3be7b7603597b8a5:0xd9137e955222647d!8m2!3d19.2132162!4d72.8491961">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 Tax Preparation Service Kandivali</a></p>
 <p>
-<a href="https://www.google.co.in/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2131808,72.8470878,17z/data=!3m1!4b1!4m5!3m4!1s0x3be7b7603597b8a5:0xd9137e955222647d!8m2!3d19.2132162!4d72.8491961">
+<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
 Investment Service Kandivali</a></p>
 
 </body>
