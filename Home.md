@@ -99,7 +99,7 @@ show relevant proofs to the Buyer of property – Escertain or make sure from th
 buyer of the property that he does not deduct TDS on the capital gains. The NRI 
 can also claim excess TDS paid at the time of return filing and claim a refund.
 </p>
-<br class="Apple-interchange-newline"><hr><hr style="height: 1">
+<br class="Apple-interchange-newline"><hr>
 <p>
 <p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>Contact us for Free Consultation --></strong></p>
 <p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>CA Mitesh and Associates Chartered Accountants Mumbai</strong></p>
@@ -111,7 +111,7 @@ can also claim excess TDS paid at the time of return filing and claim a refund.
 <a href="https://www.google.com/maps/place/CA+Mitesh+and+Associates+Chartered+Accountants+Mumbai/@19.2144898,72.8308829,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2144898!4d72.8330716">
 Client Testimonials</a></p>
 <p>
-<br class="Apple-interchange-newline"><hr><hr style="height: 1">
+<br class="Apple-interchange-newline"><hr>
 
 <h2><strong>Practice Areas:</strong></h2>
 <p><strong><a href="http://www.mnpartners.in/mumbai-tax-advisor/">Tax Advisor</a><br />
