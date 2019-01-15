@@ -1,22 +1,18 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-
 <head>
 <meta content="en-in" http-equiv="Content-Language" />
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
-
 </head>
 
 <body>
 
 <p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
-CA Kandivali West</a></p>
-<p>CA Kandivali</p>
+<a href="https://www.google.com/maps/place/CA+Mitesh+and+Associates+Chartered+Accountants+Mumbai/@19.2144898,72.8308829,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2144898!4d72.8330716">
+Chartered Accountants Mumbai</a></p>
+<p>CA in Mumbai</p>
 <p>
-<header><p><img src="http://www.mnpartners.in/wp-content/uploads/2018/09/MN-Associates-Cover2.jpg" alt="" width="573" height="330" /></p>
+<header><p><img src="http://www.mnpartners.in/wp-content/uploads/2018/12/CA-Mitesh-and-Associates-Chartered-Accountants-Mumbai.jpg" alt="" width="573" height="330" /></p>
 <p>
-<h1>CA Kandivali West</h1>
+<h1>Chartered Accountants Mumbai</h1>
 </p>
 <p>There is a good amount of confusion concerning tax implication for NRIs that 
 wish to sell any house property that they have in India. This article explores 
@@ -42,7 +38,11 @@ gains shall be taxed at the applicable tax rates for the NRI. &nbsp; </p>
 date of purchase) a TDS of 30% shall be applicable. &nbsp; </p>
 <p class="auto-style5"><strong>How to save tax on capital gains? </strong></p>
 <p>NRIs are allowed to claim exemptions under section 54 and Section 54EC on 
-long-term capital gains from sale of house property in India. &nbsp; </p>
+long-term capital gains from sale of house property in India.</p>
+
+&nbsp;
+&nbsp;
+
 <p class="auto-style1"><strong>Exemption under Section 54 </strong></p>
 <p>It is obtainable once there's a long-term financial gain on sale of a house 
 property of the NRI. The house property can be self-occupied or let-out. Please 
@@ -100,10 +100,7 @@ buyer of the property that he does not deduct TDS on the capital gains. The NRI
 can also claim excess TDS paid at the time of return filing and claim a refund.
 </p>
 <p>
-
-<p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>M N and 
-Associates Chartered Accountant CA</strong></p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">Chartered Accountant</p>
+<p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>CA Mitesh and Associates Chartered Accountants Mumbai</strong></p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">100 Divya Gunjan, Bandar Pakhadi Road, Kandivali West, Mumbai, Maharashtra 400067</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
@@ -112,23 +109,26 @@ Associates Chartered Accountant CA</strong></p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p class="auto-style4">+91 9082514106</p>
 <p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
+<a href="https://www.google.com/maps/place/CA+Mitesh+and+Associates+Chartered+Accountants+Mumbai/@19.2144898,72.8308829,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2144898!4d72.8330716">
 Client Reviews</a></p>
 <p>
 
 <p>&nbsp;</p>
-<p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
-Tax Advisor Kandivali</a></p>
-<p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
-Accounting Firm Kandivali</a></p>
-<p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
-Tax Preparation Service Kandivali</a></p>
-<p>
-<a href="https://www.google.com/maps/place/M+N+and+Associates+Chartered+Accountant+CA/@19.2145393,72.8323585,18z/data=!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2145039!4d72.83319">
-Investment Service Kandivali</a></p>
+<p><strong><a href="http://www.mnpartners.in/mumbai-tax-advisor/">Tax Advisor</a><br />
+<a href="http://www.mnpartners.in/mumbai-accounting-firm/">Accounting Firm</a><br />
+<a href="http://www.mnpartners.in/mumbai-tax-preparation-service/">Tax 
+Preparation Service</a><br />
+<a href="http://www.mnpartners.in/mumbai-investment-service/">Investment Service</a><br />
+<a href="http://www.mnpartners.in/mumbai-financial-advisory/">Financial Advisory</a><br />
+<a href="http://www.mnpartners.in/mumbai-financial-planning/">Financial Planning</a><br />
+<a href="http://www.mnpartners.in/wealth-management-mumbai/">Wealth Management</a><br />
+<a href="http://www.mnpartners.in/estate-planning-in-mumbai/">Estate Planning</a><br />
+<a href="http://www.mnpartners.in/mumbai-real-estate-advisory/">Real Estate 
+Advisory</a><br />
+<a href="http://www.mnpartners.in/mumbai-incorporate-private-limited-company/">
+Company Incorporation</a><br />
+<a href="http://www.mnpartners.in/mumbai-ca-gst/">GST</a><br />
+<a href="http://www.mnpartners.in/mumbai-audit/">Audit</a></strong></p>
 
 </body>
 
