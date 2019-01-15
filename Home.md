@@ -12,7 +12,7 @@ Chartered Accountants Mumbai</a></p>
 <p>
 <header><p><img src="http://www.mnpartners.in/wp-content/uploads/2018/12/CA-Mitesh-and-Associates-Chartered-Accountants-Mumbai.jpg" alt="" width="573" height="330" /></p>
 <p>
-<h1>NRI Taxation by Chartered Accountants Mumbai</h1>
+<h1>NRI Taxation by <a href="http://www.mnpartners.in/">Chartered Accountants Mumbai</a></h1>
 </p>
 <p>There is a good amount of confusion concerning tax implication for NRIs that 
 wish to sell any house property that they have in India. This article explores 
@@ -108,8 +108,10 @@ can also claim excess TDS paid at the time of return filing and claim a refund.
 <p class="auto-style4">+91 9082514106</p>
 <p>
 <a href="https://www.google.com/maps/place/CA+Mitesh+and+Associates+Chartered+Accountants+Mumbai/@19.2144898,72.8308829,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2144898!4d72.8330716">
-See our Client Testimonials</a></p>
+Client Testimonials</a></p>
 <p>
+<br class="Apple-interchange-newline"><hr>
+<h2><strong>Practice Areas:</strong></h2>
 
 <p>&nbsp;</p>
 <p><strong><a href="http://www.mnpartners.in/mumbai-tax-advisor/">Tax Advisor</a><br />
