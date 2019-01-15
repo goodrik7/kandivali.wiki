@@ -100,17 +100,15 @@ buyer of the property that he does not deduct TDS on the capital gains. The NRI
 can also claim excess TDS paid at the time of return filing and claim a refund.
 </p>
 <p>
+<p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>Contact us for Free Consultation --></strong></p>
 <p style="margin:0in;font-family:Calibri;" class="auto-style1"><strong>CA Mitesh and Associates Chartered Accountants Mumbai</strong></p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">100 Divya Gunjan, Bandar Pakhadi Road, Kandivali West, Mumbai, Maharashtra 400067</p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p style="margin:0in;font-family:Calibri;font-size:11.0pt">
 <a href="http://www.mnpartners.in">www.mnpartners.in</a></p>
-<p style="margin:0in;font-family:Calibri;font-size:11.0pt">&nbsp;</p>
 <p class="auto-style4">+91 9082514106</p>
 <p>
 <a href="https://www.google.com/maps/place/CA+Mitesh+and+Associates+Chartered+Accountants+Mumbai/@19.2144898,72.8308829,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0xd9137e955222647d!8m2!3d19.2144898!4d72.8330716">
-Client Reviews</a></p>
+See our Client Testimonials</a></p>
 <p>
 
 <p>&nbsp;</p>
