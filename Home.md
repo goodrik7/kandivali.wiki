@@ -12,7 +12,7 @@ Chartered Accountants Mumbai</a></p>
 <p>
 <header><p><img src="http://www.mnpartners.in/wp-content/uploads/2018/12/CA-Mitesh-and-Associates-Chartered-Accountants-Mumbai.jpg" alt="" width="573" height="330" /></p>
 <p>
-<h1>Chartered Accountants Mumbai</h1>
+<h1>NRI Taxation by Chartered Accountants Mumbai</h1>
 </p>
 <p>There is a good amount of confusion concerning tax implication for NRIs that 
 wish to sell any house property that they have in India. This article explores 
